@@ -1,4 +1,4 @@
-
+UnityPy==1.25.4
 fastapi
 uvicorn[standard]
 python-multipart
